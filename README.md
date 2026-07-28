@@ -261,4 +261,4 @@ The authors would like to thank the institutions and collaborators involved in t
 
 **GitHub**
 
-https://github.com/usuario/OpenPortableRetinograph
+https://github.com/Silvio-Marques/OpenPortableRetinograph
