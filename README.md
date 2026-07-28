@@ -6,35 +6,80 @@
 
 # Authors
 
-**Developed by**
+## Developed by
 
-Silvio Marques (IFPE)
+**Silvio Marques**  
+Federal Institute of Pernambuco (IFPE)
 
-**Advisors**
+## Advisors
 
-Tiago Lima (IFPE)
+- Tiago Lima (IFPE)
+- Helio Bentzen (IFPE)
+- David Ribeiro (IFPE)
 
-Helio Bentzen (IFPE)
+## Institution
 
-David Ribeiro (IFPE)
-
-**Institution**
-
-IFPE – Palmares Campus
-
-Maker Laboratory – Palmares Campus
-
+Federal Institute of Pernambuco (IFPE)  
+Campus Palmares – Maker Laboratory  
 Brazil
 
 ---
 
 # About the Project
 
-The **Open Portable Retinograph (OPR)** is an open-hardware project developed to provide a portable, low-cost platform for retinal fundus image acquisition.
+The **Open Portable Retinograph (OPR)** is an open-hardware research project dedicated to the development of a portable, low-cost retinal imaging device capable of acquiring retinal fundus images using commercially available components and additive manufacturing.
 
-The project combines additive manufacturing, commercially available optical components, and a Raspberry Pi-based embedded platform to enable retinal image acquisition using open-source hardware, with a focus on research, education, and future automated retinopathy screening applications.
+The project combines:
 
-The system architecture was designed to reduce the cost of conventional retinal imaging devices, facilitate replication by other institutions, and provide a platform for the future integration of embedded Artificial Intelligence algorithms.
+- 3D-printed mechanical structures;
+- Raspberry Pi embedded computing;
+- Commercial optical components;
+- Open-source software;
+- Modular architecture for future Artificial Intelligence integration.
+
+The primary objective is to democratize retinal imaging technologies by providing a platform that is affordable, reproducible, and suitable for scientific research, education, and technological development.
+
+---
+
+# Project Heritage
+
+The **Open Portable Retinograph (OPR)** is a continuation and evolution of the **Open Indirect Ophthalmoscope (OIO)** project.
+
+The OIO demonstrated that ophthalmic instruments could be developed following the principles of Open Hardware, making retinal examination technologies more accessible through additive manufacturing and open documentation.
+
+Building upon that work, the OPR extends the concept toward a dedicated portable retinograph by introducing:
+
+- A redesigned optical-mechanical architecture;
+- Digital retinal image acquisition;
+- Raspberry Pi-based embedded computing;
+- Wireless operation;
+- Remote web interface;
+- Platform prepared for embedded Artificial Intelligence.
+
+The OIO project served as an important conceptual and technical foundation for the development of the OPR.
+
+**Open Indirect Ophthalmoscope (OIO)**
+
+https://www.instructables.com/Open-Indirect-Ophthalmoscope-OIO/
+
+---
+
+# Motivation
+
+Conventional retinal imaging devices are often expensive, limiting their availability in educational institutions, research laboratories, and healthcare centers with limited resources.
+
+The Open Portable Retinograph seeks to reduce these barriers by providing an open-source, low-cost, and reproducible alternative that can support future developments in teleophthalmology and AI-assisted retinal screening.
+
+---
+
+# Objectives
+
+- Develop an open-source portable retinograph
+- Reduce the cost of retinal imaging systems
+- Facilitate replication by researchers and institutions
+- Support education in biomedical engineering and ophthalmology
+- Enable future embedded Artificial Intelligence applications
+- Encourage collaborative Open Hardware development
 
 ---
 
@@ -42,223 +87,245 @@ The system architecture was designed to reduce the cost of conventional retinal 
 
 This project is distributed under the **MIT License**.
 
-The CAD files, technical documentation, source code, and computational models may be used, modified, and redistributed under the terms of the license.
+All CAD files, source code, technical documentation, electronic schematics, and computational models may be freely used, modified, and redistributed under the terms of the MIT License.
 
 ---
 
 # Disclaimer
 
-This equipment is intended exclusively for research, technological development, and educational purposes.
+This equipment is intended exclusively for:
 
-The prototype **is not certified for clinical use** and must not be used for medical diagnosis without the appropriate approval from the relevant regulatory authorities.
+- Research
+- Education
+- Technological development
+
+The prototype **is not certified for clinical use** and must not be used for medical diagnosis without approval from the appropriate regulatory authorities.
 
 ---
 
 # Software Ecosystem
 
-The retinograph was designed with a modular architecture, allowing integration with different Artificial Intelligence systems for the analysis of acquired retinal images.
+The platform was designed with a modular architecture that enables integration with different Artificial Intelligence systems.
 
 ## OpenDR
 
-Automated Diabetic Retinopathy screening system.
+Automated Diabetic Retinopathy Screening System
 
-**Repository:**
+Repository
 
 https://github.com/heliobentzen/openDR
 
-**Key Features**
+### Features
 
-* Automated image acquisition
-* Web interface
-* TensorFlow Lite
-* Grad-CAM
-* Report generation
-* Automatic classification
+- Automatic retinal image acquisition
+- TensorFlow Lite inference
+- Grad-CAM visualization
+- Report generation
+- Automated diabetic retinopathy classification
+- Browser-based interface
 
 ---
 
 ## Glaucoma AI
 
-Deep Learning–based system for glaucoma classification from retinal images.
+Deep Learning-based glaucoma screening system.
 
-**Demo:**
+Demo
 
 https://huggingface.co/spaces/tiagopessoalim/glaucoma
 
-**Intended Applications**
+### Applications
 
-* Diagnostic second opinion
-* Glaucoma screening support
+- Automated glaucoma screening
+- Diagnostic second opinion
+- Research platform
 
 ---
 
 # Version
 
-**Current Version**
+Current Version
 
-**v1.0.0 (Functional Prototype)**
+**v1.0.0 — Functional Prototype**
 
 ---
 
 # Version 1.0 Highlights
 
-* Complete mechanical architecture developed
-* Fully parametric CAD design
-* Optical system based on a 20D condensing lens
-* Integration of first-surface mirrors
-* Structure manufactured using 3D printing
-* TPU facial support
-* Raspberry Pi 4 fully integrated into the system
-* M12 camera integration
-* High-power LED illumination system
-* Web-based remote operation interface
-* Wi-Fi communication between the Raspberry Pi and a smartphone
-* Retinal image acquisition
-* Functional prototype validated under laboratory bench conditions
+- Complete mechanical architecture
+- Fully parametric CAD project
+- Raspberry Pi 4 embedded platform
+- M12 camera integration
+- Optical system based on a 20D condensing lens
+- First-surface mirrors
+- High-power LED illumination
+- TPU facial support
+- Web-based remote control
+- Wi-Fi communication
+- Real-time retinal image acquisition
+- Laboratory validation
 
 ---
 
-# Objectives
-
-* Develop an open-source portable retinograph
-* Reduce the cost of retinal imaging equipment
-* Facilitate platform replication
-* Enable future embedded Artificial Intelligence applications
-* Support research in Ophthalmology and Biomedical Engineering
-
----
-
-# Features
+# Main Features
 
 ## Mechanical Structure
 
-* Complete CAD design
-* 3D-printed structure
-* Modular architecture
-* Focus adjustment through optical housing displacement
-* TPU facial support
+- Complete CAD design
+- Modular construction
+- Fully 3D-printed housing
+- Adjustable focus mechanism
+- TPU facial support
 
 ---
 
 ## Optical System
 
-* 20-diopter condensing lens
-* First-surface mirrors
-* M12 lens
-* Anti-reflective internal coating
-* Adjustable optical alignment
+- 20D condensing lens
+- First-surface mirrors
+- M12 imaging lens
+- Adjustable optical alignment
+- Internal anti-reflective coating
 
 ---
 
 ## Hardware
 
-* Raspberry Pi 4
-* M12 camera module
-* High-power LEDs
-* Rechargeable battery
-* Wi-Fi connectivity
+- Raspberry Pi 4
+- Camera Module
+- High-power LEDs
+- Rechargeable battery
+- Wi-Fi communication
 
 ---
 
-## User Interface
+## Software
 
-* Remote image acquisition
-* Real-time visualization
-* Image storage
-* Browser-based control
-* Compatible with smartphones and computers
+- Remote image acquisition
+- Live image preview
+- Browser-based interface
+- Image storage
+- Smartphone compatibility
+- Computer compatibility
 
 ---
 
 # Prototype Specifications
 
-| Feature              |           Value |
-| -------------------- | --------------: |
-| Development time     |        5 months |
-| Weight               |          ~800 g |
-| Cost                 |          US$491 |
-| Structure            | PLA + TPU + MDF |
-| Communication        |           Wi-Fi |
-| Interface            |             Web |
-| Battery life         |     ~40 minutes |
-| Boot time            |      ~2 minutes |
-| Simultaneous devices |               2 |
+| Feature | Value |
+|----------|------:|
+| Development Time | 5 months |
+| Weight | ~800 g |
+| Estimated Cost | US$491 |
+| Structure | PLA + TPU + MDF |
+| Communication | Wi-Fi |
+| User Interface | Web |
+| Battery Life | ~40 minutes |
+| Boot Time | ~2 minutes |
+| Simultaneous Devices | 2 |
 
 ---
 
-# Project Organization
+# Repository Structure
 
 ```text
 OpenPortableRetinograph/
 │
 ├── hardware/
-│   Files related to hardware development,
-│   including CAD models, STL files, technical drawings,
-│   bill of materials (BOM), schematics,
-│   and prototype assembly documentation.
+│   ├── CAD models
+│   ├── STL files
+│   ├── Technical drawings
+│   ├── Bill of Materials (BOM)
+│   ├── Assembly instructions
+│   └── Optical components
 │
 ├── software/
-│   Source code used by the retinograph,
-│   including Raspberry Pi applications,
-│   the web interface,
-│   and image processing algorithms.
+│   ├── Raspberry Pi applications
+│   ├── Web interface
+│   ├── Camera control
+│   ├── Image processing
+│   └── Future AI modules
 │
 ├── images/
-│   Development photographs,
-│   prototype images,
-│   rendered CAD models,
-│   and experimental results obtained
-│   during equipment testing.
+│   ├── Prototype photographs
+│   ├── CAD renderings
+│   ├── Experimental setup
+│   └── Sample retinal images
+│
+├── docs/
+│   ├── Technical documentation
+│   ├── Assembly guide
+│   ├── User manual
+│   └── Scientific publications
 │
 └── README.md
-    Main project documentation.
 ```
 
-As the project evolves, additional directories may be added for technical documentation, Artificial Intelligence models, scientific publications, and experimental results.
+As the project evolves, additional modules and documentation will be incorporated.
 
 ---
 
-# Current Status
+# Current Development Status
 
-| Module                    | Status |
-| ------------------------- | :----: |
-| CAD Design                |    ✅   |
-| Optical System            |    ✅   |
-| 3D Printing               |    ✅   |
-| Raspberry Pi Integration  |    ✅   |
-| Web Interface             |    ✅   |
-| Retinal Image Acquisition |    ✅   |
-| Optical Testing           |    ✅   |
-| Artificial Intelligence   |        |
-| Clinical Validation       |        |
+| Module | Status |
+|------------------------------|:------:|
+| Mechanical Design | ✅ |
+| CAD Modeling | ✅ |
+| Optical Design | ✅ |
+| 3D Printing | ✅ |
+| Raspberry Pi Integration | ✅ |
+| Embedded Software | ✅ |
+| Web Interface | ✅ |
+| Retinal Image Acquisition | ✅ |
+| Optical Bench Validation | ✅ |
+| AI Integration |  |
+| Clinical Validation |  |
 
 ---
 
 # Future Work
 
-* Optical system optimization
-* Development of a miniaturized version
-* TensorFlow Lite model integration
-* Automatic retinal segmentation
-* Automated retinopathy classification
-* Dedicated mobile application
-* Clinical validation
-* Open-hardware publication
+- Optical optimization
+- Miniaturized second-generation prototype
+- TensorFlow Lite deployment
+- Automated retinal segmentation
+- Embedded retinopathy screening
+- Mobile application
+- Clinical validation
+- Open Hardware publication
+- Community contributions
 
 ---
 
 # Acknowledgments
 
-The authors would like to thank the institutions and collaborators involved in the development of this project, as well as the Open Hardware community and the Open Indirect Ophthalmoscope (OIO), Raspberry Pi Foundation, and OpenCV projects, which served as important sources of inspiration for the development of this platform.
+The authors gratefully acknowledge the Federal Institute of Pernambuco (IFPE), the Maker Laboratory at Campus Palmares, and all collaborators who contributed to this project.
+
+Special recognition is given to the **Open Indirect Ophthalmoscope (OIO)** project, whose open-hardware philosophy, documentation, and optical concepts provided the foundation and inspiration for the development of the Open Portable Retinograph.
+
+The authors also thank:
+
+- The Raspberry Pi Foundation
+- The OpenCV community
+- The Open Hardware community
+- Contributors to open-source scientific software
+
+---
+
+# Citation
+
+If you use this project in academic research, please cite the corresponding publication when available.
 
 ---
 
 # Contact
 
-**Author**
+**Silvio Marques**
 
-[smxj@discente.ifpe.edu.br](mailto:smxj@discente.ifpe.edu.br)
+Email
 
-**GitHub**
+smxj@discente.ifpe.edu.br
+
+GitHub
 
 https://github.com/Silvio-Marques/OpenPortableRetinograph
