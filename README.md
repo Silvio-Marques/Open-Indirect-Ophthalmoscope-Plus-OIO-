@@ -312,12 +312,6 @@ The authors also thank:
 
 ---
 
-# Citation
-
-If you use this project in academic research, please cite the corresponding publication when available.
-
----
-
 # Contact
 
 **Silvio Marques**
