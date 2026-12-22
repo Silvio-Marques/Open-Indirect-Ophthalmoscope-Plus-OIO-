@@ -1,4 +1,4 @@
-# Open Portable Retinograph (OPR)
+# Open Indirect Ophthalmoscope Plus (OIO+)
 
 **Development of an Open-Source Portable Raspberry Pi-Based Retinograph for Retinal Image Acquisition and Automated Retinopathy Screening**
 
